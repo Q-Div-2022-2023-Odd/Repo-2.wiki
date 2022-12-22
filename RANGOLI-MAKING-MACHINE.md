@@ -28,6 +28,7 @@
 ### Design a semi-automatic rangoli making machine which is able to draw accurate designs and it should be portable and user friendly with a size of 1.5 cubic feet and be able to draw one design at a time . Budget should not exceed Rs.5000 . Once we start the machine , it should work fine for atleast 3-4 attempts
 
 
+
 # Establishing functions
 |TEAMS|Functions from User Perspective|Functions from Designer's Perspective|
 |-----|-------------------------------|-------------------------------------|
@@ -48,15 +49,20 @@
 # Morphological Chart
 |Sl no.|Sub functions|Means 1|Means 2|Means 3|Means 4|
 |------|-------------|-------|-------|-------|-------|
-|1|ON/OFF|![image](https://user-images.githubusercontent.com/120151934/209168808-6fb74e24-d21d-4710-9484-99c6f1a9c139.png)|![image](https://user-images.githubusercontent.com/120151934/209168930-55ea1d42-aeb2-42e6-a663-c03d8f6a684d.png)|![image](https://user-images.githubusercontent.com/120151934/209169012-10d86921-1667-4a0a-bfd6-d8428c22fa04.png)|![image](https://user-images.githubusercontent.com/120151934/209169103-22a5f921-44f5-4c50-a25e-fae24e240d8c.png)|
-|2|Storage of Rangoli and Dispensing|![image](https://user-images.githubusercontent.com/120151934/209170337-d0ddc812-7107-49bd-9973-03b4ba44f57b.png)|![image](https://user-images.githubusercontent.com/120151934/209170416-53131266-f047-4dae-be94-7e71fb388778.png)|![image](https://user-images.githubusercontent.com/120151934/209170500-b2573f77-82e3-43ba-9e73-97830174bcd0.png)|![image](https://user-images.githubusercontent.com/120151934/209173170-b2bfcd88-b66f-4dfc-b9de-5cf83b6da50c.png)|
-|3|Movement|![image](https://user-images.githubusercontent.com/120151934/209171331-7721b641-6b18-43f3-8283-1275ef2443ed.png)|![image](https://user-images.githubusercontent.com/120151934/209171398-fe2aa165-32e6-4978-9a87-4055650b0602.png)|![image](https://user-images.githubusercontent.com/120151934/209171461-48fc07a9-2644-4dab-97b1-e87ccce9f931.png)|![image](https://user-images.githubusercontent.com/120151934/209171536-64c62ecc-2ee1-436b-89a3-3ad200594c07.png)|
-|4|Notifying After Completion|![image](https://user-images.githubusercontent.com/120151934/209172272-e76ce399-cb63-4973-a814-7ebee24f8a06.png)|![image](https://user-images.githubusercontent.com/120151934/209172347-b03e78d8-563f-4da6-8a6c-ad18e9019392.png)|![image](https://user-images.githubusercontent.com/120151934/209172420-3f7150e5-dfe4-40b9-bda1-a47909f36235.png)|![image](https://user-images.githubusercontent.com/120151934/209172537-35743cc3-a5de-40ea-aff7-1969f75c3eb4.png)|
+|1|ON/OFF|![image](https://user-images.githubusercontent.com/120151934/209168808-6fb74e24-d21d-4710-9484-99c6f1a9c139.png)  Click Button|![image](https://user-images.githubusercontent.com/120151934/209168930-55ea1d42-aeb2-42e6-a663-c03d8f6a684d.png)  Round Button|![image](https://user-images.githubusercontent.com/120151934/209169012-10d86921-1667-4a0a-bfd6-d8428c22fa04.png)  Circular Button|![image](https://user-images.githubusercontent.com/120151934/209169103-22a5f921-44f5-4c50-a25e-fae24e240d8c.png)   Slide Button|
+|2|Storage of Rangoli and Dispensing|![image](https://user-images.githubusercontent.com/120151934/209170337-d0ddc812-7107-49bd-9973-03b4ba44f57b.png)   Pen Type Dispenser|![image](https://user-images.githubusercontent.com/120151934/209170416-53131266-f047-4dae-be94-7e71fb388778.png)   Rangoli Roller|![image](https://user-images.githubusercontent.com/120151934/209170500-b2573f77-82e3-43ba-9e73-97830174bcd0.png)   Dispenser with five openings|![image](https://user-images.githubusercontent.com/120151934/209173170-b2bfcd88-b66f-4dfc-b9de-5cf83b6da50c.png)   Sharp Dispenser for thin Rangoli|
+|3|Movement|![image](https://user-images.githubusercontent.com/120151934/209171331-7721b641-6b18-43f3-8283-1275ef2443ed.png)   Gears|![image](https://user-images.githubusercontent.com/120151934/209171398-fe2aa165-32e6-4978-9a87-4055650b0602.png)  X-Y plotter|![image](https://user-images.githubusercontent.com/120151934/209171461-48fc07a9-2644-4dab-97b1-e87ccce9f931.png)   Conveyer Belt|![image](https://user-images.githubusercontent.com/120151934/209171536-64c62ecc-2ee1-436b-89a3-3ad200594c07.png)   Wheels|
+|4|Notifying After Completion|![image](https://user-images.githubusercontent.com/120151934/209172272-e76ce399-cb63-4973-a814-7ebee24f8a06.png)   By Bulbs|![image](https://user-images.githubusercontent.com/120151934/209172347-b03e78d8-563f-4da6-8a6c-ad18e9019392.png)  Small Speaker|![image](https://user-images.githubusercontent.com/120151934/209172420-3f7150e5-dfe4-40b9-bda1-a47909f36235.png)  Buzzer|![image](https://user-images.githubusercontent.com/120151934/209172537-35743cc3-a5de-40ea-aff7-1969f75c3eb4.png)  Knob|
 
 # Selection of means for each concepts
-|Sub functions|Concept 1|Concept 2|Concept 3|Concept 4|
-|-------------|---------|---------|---------|---------|
-|1|Storing Rangoli|
+|Sl no.|Sub functions|Concept 1|Concept 2|Concept 3|Concept 4|
+|------|-------------|---------|---------|---------|---------|
+|1|ON/OFF System|Click Button|Round Button|Circular Button|Slide Button|
+|2|Charging the machine|By Battery|By Cells|By Solar Panel|-|
+|3|Moving Ability|By Gears|By Conveyer Belt|By X-Y plotter|By Wheels|
+|4|Dispensing Rangoli|By Sharp Needle with Hole|Width Adjustment|Lid to Close|Indicate After Completion|
+
+
 
 
 
