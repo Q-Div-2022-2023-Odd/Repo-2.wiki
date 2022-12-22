@@ -28,7 +28,7 @@
 ### Design a semi-automatic rangoli making machine which is able to draw accurate designs and it should be portable and user friendly with a size of 1.5 cubic feet and be able to draw one design at a time . Budget should not exceed Rs.5000 . Once we start the machine , it should work fine for atleast 3-4 attempts
 
 
-## Establishing functions
+# Establishing functions
 |TEAMS|Functions from User Perspective|Functions from Designer's Perspective|
 |-----|-------------------------------|-------------------------------------|
 |1| Draw Rangoli|It should sense the Rangoli|
@@ -40,5 +40,16 @@
 |7|-|It must have wheel movement|
 |8|-|Indication of charging|
 |9|-|Storing Rangoli|
-|10|-|Sharp needle like system for dispensing
-|11|-|
+|10|-|Sharp needle like system for dispensing |
+
+# Function Tree
+![image](https://user-images.githubusercontent.com/120151934/209168184-e71b67f9-ad98-420e-99f5-3153e02085d5.png)
+
+# Morphological Chart
+|Sl no.|Sub functions|Means 1|Means 2|Means 3|Means 4|
+|------|-------------|-------|-------|-------|-------|
+|1|ON/OFF|![image](https://user-images.githubusercontent.com/120151934/209168808-6fb74e24-d21d-4710-9484-99c6f1a9c139.png)|![image](https://user-images.githubusercontent.com/120151934/209168930-55ea1d42-aeb2-42e6-a663-c03d8f6a684d.png)|![image](https://user-images.githubusercontent.com/120151934/209169012-10d86921-1667-4a0a-bfd6-d8428c22fa04.png)|![image](https://user-images.githubusercontent.com/120151934/209169103-22a5f921-44f5-4c50-a25e-fae24e240d8c.png)|
+|2|Storage of Rangoli and Dispensing|
+
+
+
