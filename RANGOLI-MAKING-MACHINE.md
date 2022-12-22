@@ -62,6 +62,53 @@
 |3|Moving Ability|By Gears|By Conveyer Belt|By X-Y plotter|By Wheels|
 |4|Dispensing Rangoli|By Sharp Needle with Hole|Width Adjustment|Lid to Close|Indicate After Completion|
 
+# Assign Weights to the Objectives
+|Objectives|Weights|
+|----------|-------|
+|Safety|5|
+|Ease of Use|9|
+|Portability|6|
+|Use of Standard parts|7|
+|Cost|6|
+
+
+# PUGH Chart for the 4 alternative designs shown in figure
+|Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
+|-----------------|-------|--------|--------|--------|--------|
+|Safety|5|+|-|Datum|+|
+|Ease of use|9|+|+|Datum|+|
+|Portability|6|0|+|Datum|0|
+|Use of Standard parts|7|-|++|Datum|--|
+|Cost|6|+|-|Datum|+|
+|Score(+)||20|29|0|20|
+|Score(-)||7|13|0|14|
+|Total||13|16|0|6|
+
+# Diagrams of the Designs - Design 1,2,3 and 4
+Design 1![image](https://user-images.githubusercontent.com/120151934/209196847-40e66564-2900-4b6f-8984-c7732310e67c.png)  
+Design 2![image](https://user-images.githubusercontent.com/120151934/209196934-9bd3611d-ff63-45a2-bd73-c31b3d131488.png)   
+Design 3![image](https://user-images.githubusercontent.com/120151934/209196997-bbd19b89-e8e4-415f-bb4f-41f55764aa6a.png)   
+Design 4![image](https://user-images.githubusercontent.com/120151934/209197031-4b6d199b-b784-4dd9-b87d-10a2eb51ab63.png)     
+
+# Justification for the scores given
+|Design No.|Objective|Score Allotted|Justification for the score|
+|----------|---------|--------------|---------------------------|
+|1|Safety|+|Simple with no danger|
+||Ease of use|+|Simple so, no usage knowledge needed|
+||Portability|0|Similar to Datum |
+||Use of Standard Parts|-|Simple parts no advancement|
+||Cost|+|Parts are cheap|
+|2|Safety|-|Complex system may harm some users|
+||Ease of use|+|Simple on/off system|
+||Portability|+|Easily potable as it is light weight|
+||Use of Standard Parts|++|Very Advanced compared to other designs|
+||Cost|-|May cost more due to advancement|
+|3|ALL|DATUM||
+|4|Safety|+|Simple with no harm|
+||Ease of use|+|Simple on/off system|
+||Portability|0|Comparatively similar to other designs|
+||Use of Standard Parts|--|No advancement , very primitive|
+||Cost|+|Primitive so less cost|
 
 
 
