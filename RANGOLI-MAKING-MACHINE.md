@@ -87,8 +87,10 @@
 # Diagrams of the Designs - Design 1,2,3 and 4
 Design 1![image](https://user-images.githubusercontent.com/120151934/209196847-40e66564-2900-4b6f-8984-c7732310e67c.png)  
 Design 2![image](https://user-images.githubusercontent.com/120151934/209196934-9bd3611d-ff63-45a2-bd73-c31b3d131488.png)   
-Design 3![image](https://user-images.githubusercontent.com/120151934/209196997-bbd19b89-e8e4-415f-bb4f-41f55764aa6a.png)   
-Design 4![image](https://user-images.githubusercontent.com/120151934/209197031-4b6d199b-b784-4dd9-b87d-10a2eb51ab63.png)     
+Design 3![image](https://user-images.githubusercontent.com/120151934/209196997-bbd19b89-e8e4-415f-bb4f-41f55764aa6a.png)
+Design 4![image](https://user-images.githubusercontent.com/120151934/209297608-d56b1e01-ec7a-42b6-9fa4-30eb5c5ab2e5.png)
+Design 5![image](https://user-images.githubusercontent.com/120151934/209297376-e6368c8f-4ba4-431b-8e92-91d846a12da8.png)
+      
 
 # Justification for the scores given
 |Design No.|Objective|Score Allotted|Justification for the score|
@@ -109,6 +111,9 @@ Design 4![image](https://user-images.githubusercontent.com/120151934/209197031-4
 ||Portability|0|Comparatively similar to other designs|
 ||Use of Standard Parts|--|No advancement , very primitive|
 ||Cost|+|Primitive so less cost|
+
+
+
 
 
 
