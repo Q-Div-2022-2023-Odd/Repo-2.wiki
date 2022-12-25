@@ -39,3 +39,5 @@
 ||Portability|0|Comparatively similar to other designs|
 ||Use of Standard Parts|--|No advancement , very primitive|
 ||Cost|+|Primitive so less cost|
+
+
